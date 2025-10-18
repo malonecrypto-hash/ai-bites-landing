@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Bites - Stop Drowning in AI News. Start Making Decisions.</title>
+    <meta name="description" content="Curated AI intelligence for executives, engineers, and analysts. Weekly newsletter + AI-powered dashboard. Join the waitlist for 50% off.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #0891b2 0%, #22d3ee 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0891b2 0%, #22d3ee 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        /* Mobile touch targets - ensure minimum 44px height for accessibility */
+        @media (max-width: 640px) {
+            button, input[type="email"], a {
+                min-height: 44px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-32">
+            <div class="text-center">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    Stop Drowning in AI News.<br>
+                    <span class="text-yellow-300">Start Making Decisions.</span>
+                </h1>
+                <p class="text-xl sm:text-2xl text-cyan-100 mb-6 max-w-3xl mx-auto">
+                    Get our <span class="font-semibold">free weekly newsletter</span> + lock in 80% off premium tools.
+                </p>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-active mb-8">
+                    <div class="inline-block bg-yellow-400 text-cyan-900 px-4 sm:px-6 py-3 sm:py-4 rounded-xl">
+                        <p class="text-xs sm:text-sm font-semibold mb-2">⏰ OFFER ENDS IN</p>
+                        <div class="flex gap-2 sm:gap-4 items-center justify-center text-center">
+                            <div>
+                                <div class="text-2xl sm:text-3xl font-bold countdown-days">0</div>
+                                <div class="text-xs uppercase">Days</div>
+                            </div>
+                            <div class="text-xl sm:text-2xl font-bold">:</div>
+                            <div>
+                                <div class="text-2xl sm:text-3xl font-bold countdown-hours">00</div>
+                                <div class="text-xs uppercase">Hours</div>
+                            </div>
+                            <div class="text-xl sm:text-2xl font-bold">:</div>
+                            <div>
+                                <div class="text-2xl sm:text-3xl font-bold countdown-minutes">00</div>
+                                <div class="text-xs uppercase">Mins</div>
+                            </div>
+                            <div class="text-xl sm:text-2xl font-bold">:</div>
+                            <div>
+                                <div class="text-2xl sm:text-3xl font-bold countdown-seconds">00</div>
+                                <div class="text-xs uppercase">Secs</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="countdown-expired hidden mb-8">
+                    <div class="inline-block bg-red-500 text-white px-6 py-4 rounded-xl">
+                        <p class="text-lg font-bold">Offer has ended</p>
+                    </div>
+                </div>
+
+                <!-- Hero Email Form -->
+                <div class="max-w-md mx-auto mb-8">
+                    <form id="heroForm" class="flex flex-col sm:flex-row gap-3">
+                        <input
+                            type="email"
+                            id="heroEmail"
+                            placeholder="your@email.com"
+                            required
+                            class="flex-1 px-6 py-4 rounded-lg text-gray-900 text-lg focus:outline-none focus:ring-4 focus:ring-yellow-300"
+                        >
+                        <button
+                            type="submit"
+                            class="px-8 py-4 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold rounded-lg text-lg transition-colors focus:outline-none focus:ring-4 focus:ring-yellow-300"
+                        >
+                            Subscribe Free
+                        </button>
+                    </form>
+                    <p class="text-cyan-100 text-sm mt-3">
+                        Get 80% off premium access. Limited-time offer.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+                    The AI Information Problem
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Critical updates are scattered. Teams waste hours scanning sources—or miss important changes entirely.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Business Analyst Pain -->
+                <div class="bg-red-50 border-2 border-red-200 rounded-xl p-8 card-hover">
+                    <div class="text-red-600 mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Business Analysts</h3>
+                    <p class="text-gray-700 mb-4">
+                        "Which vendors moved the market yesterday? Are we missing competitive shifts?"
+                    </p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start gap-2">
+                            <span class="text-red-500 mt-1">✕</span>
+                            <span>Scattered competitor launches and pricing changes</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-red-500 mt-1">✕</span>
+                            <span>Can't separate rumors from confirmed news</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-red-500 mt-1">✕</span>
+                            <span>Hours wasted scanning multiple sources daily</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Executive Pain -->
+                <div class="bg-cyan-50 border-2 border-cyan-200 rounded-xl p-8 card-hover">
+                    <div class="text-cyan-600 mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Executives</h3>
+                    <p class="text-gray-700 mb-4">
+                        "Which platform shifts affect our quarterly strategy? What do we need to act on?"
+                    </p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">✕</span>
+                            <span>Policy/regulatory changes buried in noise</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">✕</span>
+                            <span>Can't identify strategic risks and opportunities</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">✕</span>
+                            <span>No clear "So what?" or next steps</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Engineer/PM Pain -->
+                <div class="bg-orange-50 border-2 border-orange-200 rounded-xl p-8 card-hover">
+                    <div class="text-orange-600 mb-4">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Engineers & PMs</h3>
+                    <p class="text-gray-700 mb-4">
+                        "Are we building on yesterday's capabilities? What did the frontier labs ship?"
+                    </p>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li class="flex items-start gap-2">
+                            <span class="text-orange-500 mt-1">✕</span>
+                            <span>Miss critical model/API updates affecting roadmap</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-orange-500 mt-1">✕</span>
+                            <span>Scanning arXiv, Twitter, blogs takes hours</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-orange-500 mt-1">✕</span>
+                            <span>No time to filter signal from noise</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="py-16 bg-gradient-to-br from-gray-50 to-cyan-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+                    One Source. Zero Noise. <span class="gradient-text">All Signal.</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    AI Bites delivers decision-grade intelligence—deduplicated, summarized, and cited—directly to your inbox and dashboard.
+                </p>
+            </div>
+
+            <!-- Two Product Features -->
+            <div class="grid lg:grid-cols-2 gap-8 mb-12">
+                <!-- Weekly Newsletter -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 border-2 border-cyan-200">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="bg-cyan-100 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">Weekly Newsletter</h3>
+                            <p class="text-gray-600">Curated AI intelligence digest</p>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-4 mb-6">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">Top 3-5 Market Moves</p>
+                                <p class="text-gray-600 text-sm">Concise headlines with "Why it matters for your role"</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">Rumor vs Confirmed</p>
+                                <p class="text-gray-600 text-sm">Labeled with confidence level and sources</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">Persona-Specific Insights</p>
+                                <p class="text-gray-600 text-sm">GTM implications, technical details, or strategic impact</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">First-Party Sources</p>
+                                <p class="text-gray-600 text-sm">OpenAI, Anthropic, Google, Microsoft, NVIDIA official feeds</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="bg-cyan-50 rounded-lg p-4">
+                        <p class="text-sm text-gray-700 italic">
+                            "I went from 3 hours of news scanning to 10 minutes of decision-making every Monday."
+                        </p>
+                        <p class="text-sm text-gray-600 mt-2">— Strategy Lead, Series B SaaS</p>
+                    </div>
+                </div>
+
+                <!-- AI News Dashboard -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 border-2 border-cyan-200">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="bg-cyan-100 p-3 rounded-lg">
+                            <svg class="w-8 h-8 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">AI News Dashboard</h3>
+                            <p class="text-gray-600">Search & explore on demand</p>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-4 mb-6">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">LLM-Powered Search</p>
+                                <p class="text-gray-600 text-sm">Ask natural language questions, get instant answers</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">Deep Archive Access</p>
+                                <p class="text-gray-600 text-sm">Search months of curated AI news instantly</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">Custom Filters</p>
+                                <p class="text-gray-600 text-sm">By vendor, topic, date, confidence level</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-6 h-6 text-green-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-gray-900">Export & Share</p>
+                                <p class="text-gray-600 text-sm">Generate reports for leadership or team channels</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="bg-cyan-50 rounded-lg p-4">
+                        <p class="text-sm text-gray-700 italic">
+                            "When my CEO asks 'What's happening with OpenAI pricing?'—I have an answer in 30 seconds."
+                        </p>
+                        <p class="text-sm text-gray-600 mt-2">— Head of Product, AI Startup</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newsletter Sneak Peek -->
+            <div class="bg-gradient-to-br from-cyan-50 to-white rounded-2xl shadow-xl p-8 border-2 border-cyan-100 mt-8">
+                <div class="text-center mb-6">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Free Weekly Newsletter Preview</h3>
+                    <p class="text-gray-600">Every week, get comprehensive AI market intelligence</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <!-- Left Column -->
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">Executive Summary</p>
+                                <p class="text-gray-600 text-xs">2-3 key market moves with data</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">Top 5 Market Moves</p>
+                                <p class="text-gray-600 text-xs">Detailed breakdowns with GTM impact</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">Pricing & Terms Watch</p>
+                                <p class="text-gray-600 text-xs">Cost trends in table format</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">Buzzword Radar</p>
+                                <p class="text-gray-600 text-xs">Emerging terminology explained</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">Rumor vs Confirmed</p>
+                                <p class="text-gray-600 text-xs">Credibility ratings with sources</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">60-Day Outlook</p>
+                                <p class="text-gray-600 text-xs">Forward-looking predictions</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">Partner & Logo Momentum</p>
+                                <p class="text-gray-600 text-xs">Enterprise customer wins</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-cyan-100 rounded-full p-1 mt-1">
+                                <svg class="w-4 h-4 text-cyan-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-900 text-sm">Key Takeaways</p>
+                                <p class="text-gray-600 text-xs">Executive summary bullets</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 text-center">
+                    <a href="https://us2.campaign-archive.com/?u=1b5c47ac83295501c553a3b3a&id=78c34f086e" target="_blank" class="inline-block text-cyan-600 hover:text-cyan-700 font-medium text-sm underline">
+                        View previous newsletter (Oct 2025)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Sample News Dashboard Preview -->
+            <div class="bg-white rounded-2xl shadow-xl p-8 border-2 border-gray-200 mt-8">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Sample News Dashboard</h3>
+                <div class="space-y-6">
+                    <div class="border-l-4 border-cyan-500 pl-4 py-2">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="bg-green-100 text-green-800 text-xs font-semibold px-2 py-1 rounded">CONFIRMED</span>
+                            <span class="text-gray-500 text-sm">High Confidence • Oct 15, 2025</span>
+                        </div>
+                        <h4 class="font-bold text-gray-900 mb-2 text-base sm:text-lg leading-relaxed">Anthropic Ships Claude Haiku 4.5 — Cost/Speed Play</h4>
+                        <ul class="text-gray-700 text-sm sm:text-base space-y-1 mb-2 leading-relaxed">
+                            <li>• Haiku 4.5 delivers Sonnet 4-level performance at 1/3 price, 2x faster inference</li>
+                            <li>• Enables cost-sensitive buyers (SMBs, high-volume use cases) to access near-flagship performance</li>
+                            <li>• OpenAI hasn't refreshed GPT-4o pricing since launch; this widens Anthropic's competitive wedge</li>
+                        </ul>
+                        <p class="text-cyan-700 font-semibold text-sm sm:text-base leading-relaxed">
+                            Why it matters for GTM: Partners can now pitch "enterprise-grade AI at startup budgets." Positions Anthropic as price/performance leader vs OpenAI's slower model refresh cadence.
+                        </p>
+                        <p class="text-gray-500 text-xs mt-2">Sources: TechCrunch, CNBC</p>
+                    </div>
+
+                    <p class="text-center text-cyan-600 font-medium text-sm mt-6">
+                        Confirm credible news/articles in real-time
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+                    Free Newsletter + Premium Access
+                </h2>
+                <p class="text-xl text-gray-600 mb-2">
+                    Everyone gets the free weekly newsletter. Lock in 80% off premium tools with this special offer.
+                </p>
+                <p class="text-lg text-gray-500">
+                    Special offer - limited availability
+                </p>
+            </div>
+
+            <div class="bg-gradient-to-br from-cyan-600 to-cyan-800 rounded-2xl shadow-2xl p-8 sm:p-12 text-white">
+                <div class="text-center mb-8">
+                    <div class="inline-block bg-yellow-400 text-cyan-900 px-4 py-2 rounded-full font-bold text-sm mb-4">
+                        SPECIAL OFFER - 80% OFF
+                    </div>
+                    <p class="text-cyan-200 text-sm mb-4">
+                        Newsletter is free for everyone. This is for premium dashboard + search tools.
+                    </p>
+                    <div class="mb-4">
+                        <span class="text-gray-300 line-through text-2xl">$50/month</span>
+                        <span class="text-5xl font-bold ml-4">$9.99</span>
+                        <span class="text-2xl text-cyan-200">/month</span>
+                    </div>
+                    <p class="text-cyan-200 text-lg">
+                        Pay annually: <span class="font-bold text-white">$99/year</span> (save additional $20)
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-6 mb-8">
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Weekly curated newsletter</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>AI-powered dashboard access</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>LLM-powered search</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Full archive access</span>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Persona-specific insights</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Export & sharing tools</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Priority support</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-6 h-6 text-yellow-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span>Lifetime 80% discount</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA Form -->
+                <form id="pricingForm" class="max-w-md mx-auto">
+                    <div class="flex flex-col sm:flex-row gap-3 mb-4">
+                        <input
+                            type="email"
+                            id="pricingEmail"
+                            placeholder="your@email.com"
+                            required
+                            class="flex-1 px-6 py-4 rounded-lg text-gray-900 text-lg focus:outline-none focus:ring-4 focus:ring-yellow-300"
+                        >
+                        <button
+                            type="submit"
+                            class="px-8 py-4 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold rounded-lg text-lg transition-colors focus:outline-none focus:ring-4 focus:ring-yellow-300"
+                        >
+                            Claim My Spot
+                        </button>
+                    </div>
+                    <p class="text-center text-cyan-200 text-sm countdown-active">
+                        <span class="block sm:inline">Offer ends:</span> <span class="font-bold text-yellow-300"><span class="countdown-days">0</span> days, <span class="countdown-hours">00</span>:<span class="countdown-minutes">00</span>:<span class="countdown-seconds">00</span></span>
+                    </p>
+                    <p class="text-center text-red-300 text-sm font-bold countdown-expired hidden">
+                        Offer has ended
+                    </p>
+                </form>
+
+                <div class="mt-8 pt-8 border-t border-cyan-500 text-center">
+                    <p class="text-cyan-200 text-sm">
+                        Regular pricing: $50/month starts soon • Cancel anytime • 30-day money-back guarantee
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">
+                Trusted by AI Leaders
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex items-center gap-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "Finally stopped tab-hopping between TechCrunch, arXiv, and Twitter. This saves me 5+ hours every week."
+                    </p>
+                    <p class="font-semibold text-gray-900">Sarah Chen</p>
+                    <p class="text-sm text-gray-600">Staff Engineer, Fintech Unicorn</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex items-center gap-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "The 'Why it matters for GTM' section is gold. I share these directly with our sales team."
+                    </p>
+                    <p class="font-semibold text-gray-900">Marcus Rodriguez</p>
+                    <p class="text-sm text-gray-600">VP Strategy, Series C SaaS</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <div class="flex items-center gap-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                        </svg>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "The dashboard search is incredible. When my CTO asks about policy changes, I have receipts in seconds."
+                    </p>
+                    <p class="font-semibold text-gray-900">Priya Patel</p>
+                    <p class="text-sm text-gray-600">CPO, Healthcare AI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">
+                Frequently Asked Questions
+            </h2>
+
+            <div class="space-y-6">
+                <div class="border-b border-gray-200 pb-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">
+                        Is the newsletter really free?
+                    </h3>
+                    <p class="text-gray-700">
+                        Yes. The weekly newsletter is 100% free. Premium tools (dashboard, LLM search, archive access) are $9.99/month with this offer, $50/month regular price.
+                    </p>
+                </div>
+
+                <div class="border-b border-gray-200 pb-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">
+                        When does the service launch?
+                    </h3>
+                    <p class="text-gray-700">
+                        We're launching January 2026. Special offer subscribers get early access in December 2025 to help us refine the experience.
+                    </p>
+                </div>
+
+                <div class="border-b border-gray-200 pb-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">
+                        How is this different from other AI newsletters?
+                    </h3>
+                    <p class="text-gray-700">
+                        We're not just a newsletter. You get both curated weekly digests AND an AI-powered dashboard for on-demand search. Plus, we deduplicate stories across sources, label rumors vs. confirmed news, and provide persona-specific insights (GTM, technical, strategic).
+                    </p>
+                </div>
+
+                <div class="border-b border-gray-200 pb-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">
+                        What sources do you track?
+                    </h3>
+                    <p class="text-gray-700">
+                        Official first-party sources (OpenAI, Anthropic, Google, Microsoft, NVIDIA, Meta) plus tier-1 press (TechCrunch, The Information, Reuters). We focus on quality over quantity.
+                    </p>
+                </div>
+
+                <div class="border-b border-gray-200 pb-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">
+                        Is the 80% discount really for life?
+                    </h3>
+                    <p class="text-gray-700">
+                        Yes. Subscribers who join during this offer lock in $9.99/month (or $99/year) permanently, even as regular pricing is $50/month.
+                    </p>
+                </div>
+
+                <div class="border-b border-gray-200 pb-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">
+                        Can I cancel anytime?
+                    </h3>
+                    <p class="text-gray-700">
+                        Absolutely. Cancel anytime, no questions asked. Plus, 30-day money-back guarantee if you're not satisfied.
+                    </p>
+                </div>
+
+                <div class="pb-6">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">
+                        Who is this for?
+                    </h3>
+                    <p class="text-gray-700">
+                        Executives, PMs, engineers, analysts, and anyone who needs to stay informed on AI without drowning in noise. If you've ever said "I don't have time to scan 20 sources daily," this is for you.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-20 hero-gradient text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+                Get Your Free Newsletter + 80% Off Coupon
+            </h2>
+            <p class="text-xl text-cyan-100 mb-2 max-w-2xl mx-auto">
+                Lock in 80% off. Limited-time opportunity.
+            </p>
+            <p class="text-lg text-yellow-300 font-semibold mb-8 countdown-active">
+                Offer ends in <span class="countdown-days">0</span> days
+            </p>
+            <p class="text-lg text-red-300 font-bold mb-8 countdown-expired hidden">
+                Offer has ended
+            </p>
+
+            <form id="footerForm" class="max-w-md mx-auto mb-6">
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <input
+                        type="email"
+                        id="footerEmail"
+                        placeholder="your@email.com"
+                        required
+                        class="flex-1 px-6 py-4 rounded-lg text-gray-900 text-lg focus:outline-none focus:ring-4 focus:ring-yellow-300"
+                    >
+                    <button
+                        type="submit"
+                        class="px-8 py-4 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold rounded-lg text-lg transition-colors focus:outline-none focus:ring-4 focus:ring-yellow-300"
+                    >
+                        Subscribe Free
+                    </button>
+                </div>
+            </form>
+
+            <p class="text-cyan-100 text-sm">
+                Newsletter 100% free • Premium tools 80% off
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-4">AI Bites</h3>
+                    <p class="text-sm">
+                        Curated AI intelligence for professionals who need signal, not noise.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Newsletter</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="mailto:hello@aiinsights.co" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                <p>&copy; 2025 AI Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full text-center">
+            <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">You're Subscribed!</h3>
+            <p class="text-gray-700 mb-6">
+                First newsletter arrives soon. Check your email for your 80% off premium coupon code.
+            </p>
+            <button
+                onclick="document.getElementById('successModal').classList.add('hidden')"
+                class="px-6 py-3 bg-cyan-600 hover:bg-cyan-700 text-white font-semibold rounded-lg transition-colors"
+            >
+                Got it!
+            </button>
+        </div>
+    </div>
+
+    <!-- Supabase Client Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <!-- Configuration -->
+    <script src="config.js"></script>
+    <!-- App Logic -->
+    <script src="js/app.js"></script>
+</body>
+</html>
